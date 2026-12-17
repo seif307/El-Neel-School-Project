@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="El Neel Middle School: school information, contact details and student activities.">
+    <title>El Neel Middle School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="#top" class="brand">El Neel School</a>
+            <nav aria-label="Main navigation">
+                <a href="#gallery">Gallery</a>
+                <a href="#info">Information</a>
+                <a href="#activities">Activities</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <section class="hero">
+            <div class="wrap">
+                <h1>El Neel Middle School</h1>
+                <p>A place where every student learns, plays and creates.</p>
+                <a class="btn" href="#info">Contact the school</a>
+            </div>
+        </section>
+
+        <section id="gallery" class="section wrap">
+            <h2>Our School</h2>
+            <div class="gallery">
+                <img src="image1.jfif" alt="El Neel school photo 1" loading="lazy">
+                <img src="image2.jfif" alt="El Neel school photo 2" loading="lazy">
+                <img src="image3.jfif" alt="El Neel school photo 3" loading="lazy">
+            </div>
+        </section>
+
+        <section id="info" class="section alt">
+            <div class="wrap">
+                <h2>Basic Information</h2>
+                <div class="cards">
+                    <article class="card">
+                        <span class="icon" aria-hidden="true">🏫</span>
+                        <h3>School Name</h3>
+                        <p>El Neel Language School</p>
+                    </article>
+                    <article class="card">
+                        <span class="icon" aria-hidden="true">📍</span>
+                        <h3>Address</h3>
+                        <p>El Neel Street</p>
+                    </article>
+                    <article class="card">
+                        <span class="icon" aria-hidden="true">📞</span>
+                        <h3>Phone</h3>
+                        <p><a href="tel:01019182024">01019182024</a></p>
+                    </article>
+                    <article class="card">
+                        <span class="icon" aria-hidden="true">✉️</span>
+                        <h3>Email</h3>
+                        <p><a href="mailto:ElNeelSchool@gmail.com">ElNeelSchool@gmail.com</a></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="activities" class="section wrap">
+            <h2>School Activities</h2>
+            <ul class="activities">
+                <li><span aria-hidden="true">⚽</span> Football</li>
+                <li><span aria-hidden="true">🏀</span> Basketball</li>
+                <li><span aria-hidden="true">🎨</span> Drawing</li>
+                <li><span aria-hidden="true">✏️</span> Sketching</li>
+                <li><span aria-hidden="true">📚</span> Reading</li>
+                <li><span aria-hidden="true">🎤</span> Singing</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 El Neel Middle School. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
